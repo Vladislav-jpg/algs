@@ -285,7 +285,7 @@ public class chapter10 {
      */
     public static void floydWarshall(int[][] graph) {
         int n = graph.length;
-        int INF = 1_000_000_000;
+        int INF = Integer.MAX_VALUE;
         int[][] dist = new int[n][n];
 
         // Инициализация матрицы расстояний
